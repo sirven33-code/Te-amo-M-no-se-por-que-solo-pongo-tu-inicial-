@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Carta de Navidad</title>
+<link rel="icon" type="image/png" href="imagenes/logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&display=swap">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<section id="sobre" class="screen on">
+  <h1 class="bigTitle" id="sobreTitulo"></h1>
+  <button id="envelope" aria-label="Abrir el sobre">
+    <span class="back"></span><span class="sheet"></span>
+    <span class="side left"></span><span class="side right"></span><span class="bottom"></span>
+   <span class="seal">🎁</span>
+  </button>
+  <p class="hint">Toca el sobre</p>
+</section>
+
+<section id="letter" class="screen"><div class="page">
+  <button id="x" aria-label="Cerrar">✕</button>
+  <h2 id="letterTitle"></h2>
+  <div class="txt" id="p1"></div><div class="txt song" id="song"></div><div class="txt" id="p2"></div>
+  <img id="cartaImg" alt="">
+  <p id="firma"></p>
+  <div class="center"><button class="btn" id="go">Abrir tu sorpresa 🎁</button></div>
+</div></section>
+
+<canvas id="snow"></canvas>
+<button id="music">♫ Música: apagada</button>
+<audio id="audio" loop></audio>
+
+<section id="modal" class="screen"><div class="box">
+  <h2 id="gTitle"></h2><div class="txt center" id="gText"></div><div id="video"></div>
+  <div class="center"><button class="btn" id="close">Cerrar</button></div>
+</div></section>
+
+<h1 id="title"></h1>
+<p id="tip">Toca los regalos 🎁</p>
+<div id="bar"><button class="btn" id="readAgain">💌 Carta</button><button class="btn" id="again">💗 Repetir</button></div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

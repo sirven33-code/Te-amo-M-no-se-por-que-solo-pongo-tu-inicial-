@@ -1,0 +1,10 @@
+COMO EDITAR EN VISUAL STUDIO CODE
+1. Descomprime el ZIP.
+2. En VS Code: Archivo > Abrir carpeta > "navidad".
+3. Abre config.js: ahi estan la carta, la cancion, los regalos, los videos y los mensajes.
+4. Imagenes: reemplaza los archivos de la carpeta "imagenes" usando el mismo nombre (mejor PNG sin fondo).
+MUSICA: copia tu cancion en la carpeta "navidad" con el nombre musica.mp3
+5. Guarda y abre index.html con doble clic (o recarga la pagina).
+
+PARA ENVIARLO COMO LINK
+Sube la carpeta "navidad" completa a un hosting gratis, por ejemplo https://app.netlify.com/drop
